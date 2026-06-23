@@ -1,2 +1,2 @@
-# healthcare-sql-project
+# healthcare_analysis.sql
 SQL analysis on healthcare dataset
